@@ -1,0 +1,111 @@
+.think-section {
+  padding: 4rem 2rem;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.think-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  max-width: 1200px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+/* ====== IMAGE SECTION ====== */
+.think-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.think-image img {
+  width: 100%;
+  max-width: 550px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ====== TEXT SECTION ====== */
+.think-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.5rem;
+  text-align: left;
+}
+
+.think-text h2 {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #111;
+}
+
+.think-btn {
+  margin-top: 2rem;
+  background: linear-gradient(135deg, #6a0dad, #8b5cf6);
+  color: #fff;
+  border: none;
+  text-align: center;
+  padding: 14px 36px;
+  border-radius: 10px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 18px rgba(138, 43, 226, 0.25);
+}
+
+.think-btn:hover {
+  background: linear-gradient(135deg, #57108f, #7c3aed);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(90, 0, 160, 0.3);
+}
+
+.arrow {
+  margin-left: 8px;
+  font-size: 1.2rem;
+}
+
+/* ====== RESPONSIVE DESIGN ====== */
+@media (max-width: 900px) {
+  .think-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .think-text {
+    align-items: center;
+    text-align: center;
+  }
+
+  .think-text h2 {
+    font-size: 2.3rem;
+  }
+
+  .think-btn {
+    margin-top: 0.5rem;
+  }
+
+  .think-image img {
+    max-width: 400px;
+  }
+}
+
+@media (max-width: 500px) {
+  .think-text h2 {
+    font-size: 2rem;
+  }
+
+  .think-btn {
+    font-size: 0.9rem;
+    padding: 0.8rem 1.5rem;
+  }
+}

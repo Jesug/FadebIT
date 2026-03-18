@@ -1,0 +1,213 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 100px 6%;
+  background: linear-gradient(135deg, #ffffff 0%, #f8faff 100%);
+  color: #1e1b4b; /* deep blue-violet */
+  gap: 10rem;
+  /* Center content and limit width */
+  max-width: 1450px;
+  margin: 0 auto;
+  overflow: hidden; /* prevents scrollbars during animation */
+}
+
+/* --- Text Section --- */
+.hero-text {
+  flex: 1;
+  animation: slideInLeft 1s ease-out both;
+}
+
+.hero-text h1 {
+  font-size: 2.8em;
+  line-height: 1.3;
+  margin-bottom: 1.2rem;
+  color: #3b1971;
+  font-weight: 700;
+  font-family: "Oswald", sans-serif;
+}
+
+.hero-text p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #374151;
+  margin-bottom: 1rem;
+}
+
+/* --- Benefits List --- */
+.benefits-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0;
+}
+
+.benefits-list li {
+  font-size: 1rem;
+  margin-bottom: 0.7rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #312e81;
+  background: #f3f4f6;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.benefits-list li:hover {
+  transform: translateX(5px);
+  background: #e0e7ff;
+}
+
+/* --- Note --- */
+.strategic-note {
+  margin-top: 1.5rem;
+  color: #4b257a;
+  font-size: 1.5rem;
+  font-family: "Oswald", sans-serif;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+/* --- Button --- */
+.btn {
+  margin-top: 2rem;
+  background: linear-gradient(135deg, #6a0dad, #8b5cf6);
+  color: #fff;
+  border: none;
+  padding: 14px 36px;
+  border-radius: 10px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 18px rgba(138, 43, 226, 0.25);
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #57108f, #7c3aed);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(90, 0, 160, 0.3);
+}
+
+/* --- Image Section --- */
+.hero-img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: slideInRight 1.2s ease-out both;
+}
+
+.hero-img img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.hero-img img:hover {
+  transform: scale(1.03);
+}
+
+/* --- Animations --- */
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column; /* 👈 text first, image below */
+    text-align: left;
+    padding: 70px 5%;
+    gap: 3rem; /* add spacing between text and image */
+  }
+
+  .hero-text {
+    animation: slideInUp 1s ease-out both;
+  }
+
+  .hero-img {
+    animation: slideInDown 1.2s ease-out both;
+  }
+
+  .hero-text h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-text p,
+  .strategic-note {
+    font-size: 0.95rem;
+  }
+
+  .benefits-list li {
+    justify-content: center;
+  }
+
+  .btn {
+    width: auto;              /* ✅ keep button at natural width */
+    padding: 10px 20px;       /* balanced padding */
+    margin: 1.5rem auto 0;    /* centers the button */
+    display: inline-block;    /* ensures proper centering in text-align: center */
+  }
+
+
+  .hero-img img {
+    max-width: 420px;
+  }
+}
+
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 60px 4%;
+  }
+
+  .btn {
+    padding: 6px 12px;
+    font-size: 0.8em;
+  }
+}
